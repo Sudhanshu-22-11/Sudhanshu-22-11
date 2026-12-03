@@ -94,37 +94,53 @@
   <rect x="1" y="1" width="1098" height="288" rx="20" fill="url(#st-dots)"/>
   <rect x="1" y="1" width="1098" height="288" rx="20" stroke="url(#st-border-grad)" stroke-width="1.4"/>
   
-      <text x="32" y="44" class="st-mono" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.4">// 06 · GITHUB ANALYTICS (SELF-CONTAINED SVG)</text>
+      <text x="32" y="44" class="st-mono" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.4">// 06 · LIVE GITHUB STATS &amp; STREAK</text>
+      <text id="st-updated" x="1072" y="44" text-anchor="end" class="st-mono" font-size="10" fill="#64748b">SYNCED 03 Dec 2026</text>
 
       <!-- Card 1: Overall Stats + Grade Ring -->
       <rect x="24" y="64" width="350" height="202" rx="16" fill="#0c101b" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="44" y="94" class="st-sans" font-size="16" font-weight="700" fill="#f8fafc">Sudhanshu&apos;s GitHub Stats</text>
       <text x="44" y="126" class="st-mono" font-size="11.5" fill="#94a3b8">Yearly Contribs:</text>
-      <text x="196" y="126" class="st-mono" font-size="11.5" font-weight="700" fill="#38bdf8">149+</text>
+      <text id="st-contribs" x="196" y="126" class="st-mono" font-size="11.5" font-weight="700" fill="#38bdf8">149</text>
       <text x="44" y="152" class="st-mono" font-size="11.5" fill="#94a3b8">Public Repos:</text>
-      <text x="196" y="152" class="st-mono" font-size="11.5" font-weight="700" fill="#818cf8">9</text>
+      <text id="st-repos" x="196" y="152" class="st-mono" font-size="11.5" font-weight="700" fill="#818cf8">9</text>
       <text x="44" y="178" class="st-mono" font-size="11.5" fill="#94a3b8">Followers:</text>
-      <text x="196" y="178" class="st-mono" font-size="11.5" font-weight="700" fill="#2dd4bf">3</text>
-      <text x="44" y="204" class="st-mono" font-size="11.5" fill="#94a3b8">Shipped Apps:</text>
-      <text x="196" y="204" class="st-mono" font-size="11.5" font-weight="700" fill="#60a5fa">6</text>
+      <text id="st-followers" x="196" y="178" class="st-mono" font-size="11.5" font-weight="700" fill="#2dd4bf">3</text>
+      <text x="44" y="204" class="st-mono" font-size="11.5" fill="#94a3b8">Total Stars:</text>
+      <text id="st-stars" x="196" y="204" class="st-mono" font-size="11.5" font-weight="700" fill="#60a5fa">0</text>
       <text x="44" y="236" class="st-mono" font-size="10" fill="#64748b">VERIFIED VIA GITHUB API</text>
 
       <circle cx="304" cy="166" r="40" stroke="#1e293b" stroke-width="7"/>
       <circle cx="304" cy="166" r="40" stroke="url(#st-aurora)" stroke-width="7" stroke-linecap="round" transform="rotate(-90 304 166)" class="st-grade-ring"/>
-      <text x="304" y="173" text-anchor="middle" class="st-sans" font-size="24" font-weight="700" fill="#f8fafc">A+</text>
+      <text id="st-grade" x="304" y="173" text-anchor="middle" class="st-sans" font-size="24" font-weight="700" fill="#f8fafc">A+</text>
 
       <!-- Card 2: Top Languages -->
       <rect x="390" y="64" width="350" height="202" rx="16" fill="#0c101b" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="410" y="94" class="st-sans" font-size="16" font-weight="700" fill="#f8fafc">Top Languages (Live Repo Ratio)</text>
-      <text x="410" y="134" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript</text><text x="720" y="134" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#38bdf8">68.3%</text><rect x="410" y="141" width="310" height="8" rx="4" fill="#1e293b"/><rect x="410" y="141" width="204" height="8" rx="4" fill="#38bdf8" class="st-lbar"/><text x="410" y="167" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">JavaScript</text><text x="720" y="167" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#fbbf24">18.9%</text><rect x="410" y="174" width="310" height="8" rx="4" fill="#1e293b"/><rect x="410" y="174" width="56" height="8" rx="4" fill="#fbbf24" class="st-lbar"/><text x="410" y="200" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">HTML</text><text x="720" y="200" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#818cf8">8.2%</text><rect x="410" y="207" width="310" height="8" rx="4" fill="#1e293b"/><rect x="410" y="207" width="24" height="8" rx="4" fill="#818cf8" class="st-lbar"/><text x="410" y="233" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">CSS</text><text x="720" y="233" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#2dd4bf">4.6%</text><rect x="410" y="240" width="310" height="8" rx="4" fill="#1e293b"/><rect x="410" y="240" width="13" height="8" rx="4" fill="#2dd4bf" class="st-lbar"/>
+      <text id="st-lang-0-name" x="410" y="134" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript</text><text id="st-lang-0-pct" x="720" y="134" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#38bdf8">68.3%</text><rect x="410" y="141" width="310" height="8" rx="4" fill="#1e293b"/><rect id="st-lang-0-bar" x="410" y="141" width="211" height="8" rx="4" fill="#38bdf8" class="st-lbar"/><text id="st-lang-1-name" x="410" y="167" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">JavaScript</text><text id="st-lang-1-pct" x="720" y="167" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#fbbf24">18.9%</text><rect x="410" y="174" width="310" height="8" rx="4" fill="#1e293b"/><rect id="st-lang-1-bar" x="410" y="174" width="58" height="8" rx="4" fill="#fbbf24" class="st-lbar"/><text id="st-lang-2-name" x="410" y="200" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">HTML</text><text id="st-lang-2-pct" x="720" y="200" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#818cf8">8.2%</text><rect x="410" y="207" width="310" height="8" rx="4" fill="#1e293b"/><rect id="st-lang-2-bar" x="410" y="207" width="25" height="8" rx="4" fill="#818cf8" class="st-lbar"/><text id="st-lang-3-name" x="410" y="233" class="st-mono" font-size="11" font-weight="600" fill="#e2e8f0">CSS</text><text id="st-lang-3-pct" x="720" y="233" text-anchor="end" class="st-mono" font-size="11" font-weight="700" fill="#2dd4bf">4.6%</text><rect x="410" y="240" width="310" height="8" rx="4" fill="#1e293b"/><rect id="st-lang-3-bar" x="410" y="240" width="14" height="8" rx="4" fill="#2dd4bf" class="st-lbar"/>
 
-      <!-- Card 3: Contribution Momentum -->
+      <!-- Card 3: Streak & Contributions -->
       <rect x="756" y="64" width="320" height="202" rx="16" fill="#0c101b" stroke="#ffffff" stroke-opacity="0.08"/>
-      <text x="776" y="94" class="st-sans" font-size="16" font-weight="700" fill="#f8fafc">2026 Build Momentum</text>
-      <circle cx="916" cy="162" r="34" stroke="#1e293b" stroke-width="6"/>
-      <circle cx="916" cy="162" r="34" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" transform="rotate(-90 916 162)" class="st-streak"/>
-      <text x="916" y="168" text-anchor="middle" class="st-sans" font-size="20" font-weight="700" fill="#38bdf8">149</text>
-      <text x="916" y="218" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#e2e8f0">TOTAL CONTRIBUTIONS</text>
-      <text x="916" y="238" text-anchor="middle" class="st-mono" font-size="10" fill="#2dd4bf">PESITM · AI &amp; 3D WEB BUILDER</text>
+      <text x="776" y="94" class="st-sans" font-size="16" font-weight="700" fill="#f8fafc">Contribution Streak</text>
+
+      <text id="st-streak-total" x="808" y="160" text-anchor="middle" class="st-sans" font-size="22" font-weight="700" fill="#f8fafc">149</text>
+      <text x="808" y="182" text-anchor="middle" class="st-mono" font-size="9.5" fill="#94a3b8">TOTAL</text>
+      <text x="808" y="196" text-anchor="middle" class="st-mono" font-size="9.5" fill="#94a3b8">CONTRIBS</text>
+
+      <line x1="858" y1="118" x2="858" y2="216" stroke="#ffffff" stroke-opacity="0.08"/>
+
+      <circle cx="916" cy="154" r="32" stroke="#1e293b" stroke-width="5.5"/>
+      <circle cx="916" cy="154" r="32" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round" transform="rotate(-90 916 154)" class="st-streak"/>
+      <text id="st-streak-curr" x="916" y="161" text-anchor="middle" class="st-sans" font-size="21" font-weight="700" fill="#38bdf8">0</text>
+      <text x="916" y="204" text-anchor="middle" class="st-mono" font-size="9.5" font-weight="700" fill="#38bdf8">CURRENT</text>
+      <text x="916" y="218" text-anchor="middle" class="st-mono" font-size="9.5" fill="#94a3b8">STREAK</text>
+
+      <line x1="974" y1="118" x2="974" y2="216" stroke="#ffffff" stroke-opacity="0.08"/>
+
+      <text id="st-streak-longest" x="1024" y="160" text-anchor="middle" class="st-sans" font-size="22" font-weight="700" fill="#2dd4bf">9</text>
+      <text x="1024" y="182" text-anchor="middle" class="st-mono" font-size="9.5" fill="#94a3b8">LONGEST</text>
+      <text x="1024" y="196" text-anchor="middle" class="st-mono" font-size="9.5" fill="#94a3b8">STREAK</text>
+
+      <text x="916" y="246" text-anchor="middle" class="st-mono" font-size="9.5" fill="#64748b">AUTO-UPDATES ON PUSH &amp; DAILY CRON</text>
     
 </svg>
