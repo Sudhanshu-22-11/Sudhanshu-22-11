@@ -1,58 +1,78 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg?v=2" />
-  <source media="(prefers-color-scheme: dark)" srcset="./hero.svg?v=2" />
-  <img width="100%" src="./hero.svg?v=2" alt="Sudhanshu Kumar Pandey — Developer Hero" />
-</picture>
+<a href="https://github.com/Sudhanshu-22-11?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./hero-light.svg?v=3" />
+    <source media="(prefers-color-scheme: dark)" srcset="./hero.svg?v=3" />
+    <img width="100%" src="./hero.svg?v=3" alt="Sudhanshu Kumar Pandey — Developer Hero" />
+  </picture>
+</a>
 
 <br/><br/>
 
-<img width="100%" src="./about-life.svg?v=2" alt="What I Build & Hobbies Carousel" />
+<a href="https://github.com/Sudhanshu-22-11/portfolio2.0">
+  <img width="100%" src="./about-life.svg?v=3" alt="What I Build & Hobbies Carousel" />
+</a>
 
 <br/><br/>
 
-<img width="100%" src="./stack.svg?v=2" alt="Orbiting Tech Stack & Arsenal" />
+<a href="https://github.com/Sudhanshu-22-11?tab=repositories">
+  <img width="100%" src="./stack.svg?v=3" alt="Orbiting Tech Stack & Arsenal" />
+</a>
 
 <br/><br/>
 
-<img width="100%" src="./id-dashboard.svg?v=2" alt="Developer ID Badge & Builder Dashboard" />
+<a href="https://www.linkedin.com/in/sudhanshu-kumar-pandey-b52652381">
+  <img width="100%" src="./id-dashboard.svg?v=3" alt="Developer ID Badge & Builder Dashboard" />
+</a>
 
 <br/><br/>
 
-<img width="100%" src="./projects.svg?v=2" alt="Featured Projects & Creations" />
-
-<p>
-  <a href="https://github.com/Sudhanshu-22-11/ResQ-AI"><img src="https://img.shields.io/badge/01_ResQ--AI-090b12?style=for-the-badge&logo=github&logoColor=38bdf8" alt="ResQ-AI" /></a>
-  <a href="https://food-wise-puce.vercel.app"><img src="https://img.shields.io/badge/02_FoodWise_Live-090b12?style=for-the-badge&logo=vercel&logoColor=2dd4bf" alt="FoodWise Live" /></a>
-  <a href="https://github.com/Sudhanshu-22-11/sih-unified-tribal-scholarship"><img src="https://img.shields.io/badge/03_SIH_Tribal-090b12?style=for-the-badge&logo=github&logoColor=818cf8" alt="SIH Tribal" /></a>
-  <a href="https://github.com/Sudhanshu-22-11/ankur-3d-car-store"><img src="https://img.shields.io/badge/04_3D_Car_Store-090b12?style=for-the-badge&logo=threedotjs&logoColor=60a5fa" alt="3D Car Store" /></a>
-  <a href="https://github.com/Sudhanshu-22-11/Exam-Guardrail"><img src="https://img.shields.io/badge/05_Exam_Guardrail-090b12?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Exam Guardrail" /></a>
-  <a href="https://github.com/Sudhanshu-22-11/portfolio2.0"><img src="https://img.shields.io/badge/06_Portfolio_2.0-090b12?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="Portfolio 2.0" /></a>
-</p>
-
-<br/>
-
-<img width="100%" src="./stats.svg?v=2" alt="GitHub Stats, Top Languages & Momentum" />
-
-<br/><br/>
-
-<img width="100%" src="./highlights.svg?v=2" alt="Education, Hackathons & Milestones" />
-
-<br/><br/>
-
-<img width="100%" src="./connect.svg?v=2" alt="Connect with Sudhanshu" />
+<a href="https://github.com/Sudhanshu-22-11?tab=repositories">
+  <img width="100%" src="./proj-header.svg?v=3" alt="Featured Creations Header" />
+</a>
+<a href="https://github.com/Sudhanshu-22-11/ResQ-AI">
+  <img width="100%" src="./proj-01.svg?v=3" alt="01 ResQ-AI — Open Repo" />
+</a>
+<a href="https://food-wise-puce.vercel.app">
+  <img width="100%" src="./proj-02.svg?v=3" alt="02 FoodWise — Live on Vercel" />
+</a>
+<a href="https://github.com/Sudhanshu-22-11/sih-unified-tribal-scholarship">
+  <img width="100%" src="./proj-03.svg?v=3" alt="03 Unified Tribal Scholarship — Open Repo" />
+</a>
+<a href="https://github.com/Sudhanshu-22-11/ankur-3d-car-store">
+  <img width="100%" src="./proj-04.svg?v=3" alt="04 3D Car Showroom — Open Repo" />
+</a>
+<a href="https://github.com/Sudhanshu-22-11/Exam-Guardrail">
+  <img width="100%" src="./proj-05.svg?v=3" alt="05 Exam Guardrail — Open Repo" />
+</a>
+<a href="https://github.com/Sudhanshu-22-11/portfolio2.0">
+  <img width="100%" src="./proj-06.svg?v=3" alt="06 3D Portfolio 2.0 — Open Repo" />
+</a>
 
 <br/><br/>
 
 <a href="https://github.com/Sudhanshu-22-11">
-  <img src="https://img.shields.io/badge/GitHub-Sudhanshu--22--11-090b12?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" />
+  <img width="100%" src="./stats.svg?v=3" alt="GitHub Stats, Top Languages & Momentum" />
 </a>
-<a href="https://www.linkedin.com/in/sudhanshu-kumar-pandey-b52652381">
-  <img src="https://img.shields.io/badge/LinkedIn-Sudhanshu_Kumar_Pandey-090b12?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" />
+
+<br/><br/>
+
+<a href="https://github.com/Sudhanshu-22-11"><img width="24%" src="./hl-01.svg?v=3" alt="B.E. Data Science @ PESITM" /></a>
+<a href="https://github.com/Sudhanshu-22-11/sih-unified-tribal-scholarship"><img width="24%" src="./hl-02.svg?v=3" alt="Smart India Hackathon" /></a>
+<a href="https://github.com/Sudhanshu-22-11/Exam-Guardrail"><img width="24%" src="./hl-03.svg?v=3" alt="Team BrainBytes" /></a>
+<a href="https://github.com/Sudhanshu-22-11/ankur-3d-car-store"><img width="24%" src="./hl-04.svg?v=3" alt="Three.js & R3F" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/Sudhanshu-22-11">
+  <img width="100%" src="./connect-banner.svg?v=3" alt="Let's Connect Banner" />
 </a>
-<a href="mailto:anshu402pandey@gmail.com">
-  <img src="https://img.shields.io/badge/Email-anshu402pandey%40gmail.com-090b12?style=for-the-badge&logo=gmail&logoColor=818cf8" alt="Email" />
-</a>
+
+<a href="https://github.com/Sudhanshu-22-11"><img width="49.5%" src="./link-github.svg?v=3" alt="GitHub @Sudhanshu-22-11" /></a>
+<a href="https://www.linkedin.com/in/sudhanshu-kumar-pandey-b52652381"><img width="49.5%" src="./link-linkedin.svg?v=3" alt="LinkedIn Sudhanshu Kumar Pandey" /></a>
+
+<a href="mailto:anshu402pandey@gmail.com"><img width="49.5%" src="./link-email.svg?v=3" alt="Email anshu402pandey@gmail.com" /></a>
+<a href="https://github.com/Sudhanshu-22-11/portfolio2.0"><img width="49.5%" src="./link-portfolio.svg?v=3" alt="3D Portfolio 2.0" /></a>
 
 </div>
