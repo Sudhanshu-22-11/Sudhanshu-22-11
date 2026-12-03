@@ -44,7 +44,7 @@
       .a-sans { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; }
       .a-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
       .a-script { font-family: 'Pacifico', cursive, sans-serif; }
-      @keyframes a-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes a-pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
       @keyframes a-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
       @keyframes a-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
       
@@ -85,134 +85,124 @@
     
     </style>
     <linearGradient id="a-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.55"/>
     </linearGradient>
     <linearGradient id="a-aurora" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
     </linearGradient>
-    <pattern id="a-dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#94a3b8" fill-opacity="0.14"/>
+    <pattern id="a-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#94a3b8" fill-opacity="0.12"/>
     </pattern>
-    <radialGradient id="a-glow-tl" cx="15%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#0d0e16" stop-opacity="0"/>
+    <radialGradient id="a-glow-tl" cx="12%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="a-glow-br" cx="85%" cy="85%" r="55%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0d0e16" stop-opacity="0"/>
+    <radialGradient id="a-glow-br" cx="88%" cy="86%" r="52%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0"/>
     </radialGradient>
     
   </defs>
-  <rect x="1" y="1" width="1098" height="383" rx="20" fill="#0d0e16"/>
+  <rect x="1" y="1" width="1098" height="383" rx="20" fill="#090b12"/>
   <rect x="1" y="1" width="1098" height="383" rx="20" fill="url(#a-glow-tl)"/>
   <rect x="1" y="1" width="1098" height="383" rx="20" fill="url(#a-glow-br)"/>
   <rect x="1" y="1" width="1098" height="383" rx="20" fill="url(#a-dots)"/>
-  <rect x="1" y="1" width="1098" height="383" rx="20" stroke="url(#a-border-grad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1098" height="383" rx="20" stroke="url(#a-border-grad)" stroke-width="1.4"/>
   
-      <!-- Left Card: WHAT I BUILD -->
-      <rect x="20" y="20" width="510" height="345" rx="16" fill="#10121e" stroke="#ffffff" stroke-opacity="0.09"/>
-      <text x="44" y="50" class="a-mono" font-size="11" font-weight="700" fill="#22d3ee" letter-spacing="1.4">// 01 · WHAT I BUILD</text>
+      <rect x="20" y="20" width="510" height="345" rx="16" fill="#0c101b" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="44" y="50" class="a-mono" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1.4">// 01 · WHAT I BUILD</text>
       <text x="44" y="74" class="a-sans" font-size="20" font-weight="700" fill="#f8fafc">Engineering Intelligence &amp; Motion</text>
 
-      <!-- Fake Browser Window -->
-      <rect x="44" y="88" width="460" height="84" rx="12" fill="#0b0d15" stroke="#22d3ee" stroke-opacity="0.25"/>
-      <rect x="44" y="88" width="460" height="24" rx="12" fill="#151828"/>
-      <circle cx="60" cy="100" r="3.5" fill="#fb7185"/>
-      <circle cx="72" cy="100" r="3.5" fill="#fbbf24"/>
-      <circle cx="84" cy="100" r="3.5" fill="#34d399"/>
-      <rect x="104" y="93" width="240" height="14" rx="4" fill="#0d0e16"/>
+      <rect x="44" y="88" width="460" height="84" rx="12" fill="#090b12" stroke="#38bdf8" stroke-opacity="0.22"/>
+      <rect x="44" y="88" width="460" height="24" rx="12" fill="#131828"/>
+      <circle cx="60" cy="100" r="3.5" fill="#f43f5e"/>
+      <circle cx="72" cy="100" r="3.5" fill="#f59e0b"/>
+      <circle cx="84" cy="100" r="3.5" fill="#10b981"/>
+      <rect x="104" y="93" width="240" height="14" rx="4" fill="#090b12"/>
       <text x="114" y="103" class="a-mono" font-size="9.5" fill="#94a3b8">https://sudhanshu.dev/workspace</text>
-      <text x="60" y="132" class="a-mono" font-size="11" fill="#a78bfa">const</text>
+      <text x="60" y="132" class="a-mono" font-size="11" fill="#818cf8">const</text>
       <text x="100" y="132" class="a-mono" font-size="11" fill="#e2e8f0">mission = &quot;Build practical AI &amp; 3D apps&quot;;</text>
-      <text x="60" y="154" class="a-mono" font-size="11" fill="#22d3ee">&gt; shipping:</text>
-      <text x="142" y="154" class="a-mono" font-size="11" fill="#34d399">ResQ-AI • FoodWise • SIH-2026</text>
-      <rect x="364" y="143" width="7" height="12" fill="#22d3ee" class="a-cursor"/>
+      <text x="60" y="154" class="a-mono" font-size="11" fill="#38bdf8">&gt; shipping:</text>
+      <text x="142" y="154" class="a-mono" font-size="11" fill="#2dd4bf">ResQ-AI • FoodWise • SIH-2026</text>
+      <rect x="364" y="143" width="7" height="12" fill="#38bdf8" class="a-cursor"/>
 
-      <rect x="44" y="186" width="460" height="50" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/><rect x="56" y="196" width="30" height="30" rx="8" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.4"/><path d="M12 3L4 9v6l8 6 8-6V9l-8-6z" transform="translate(59,199)" stroke="#22d3ee" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="208" class="a-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">AI &amp; Data Science</text><text x="98" y="225" class="a-mono" font-size="10.5" fill="#94a3b8">Python, ML pipelines &amp; intelligent triage systems</text><rect x="44" y="244" width="460" height="50" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/><rect x="56" y="254" width="30" height="30" rx="8" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/><path d="M4 6h16v12H4z M8 10l2 2-2 2 M12 14h4" transform="translate(59,257)" stroke="#a78bfa" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="266" class="a-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Full-Stack Products</text><text x="98" y="283" class="a-mono" font-size="10.5" fill="#94a3b8">Next.js, TypeScript, Prisma &amp; scalable backends</text><rect x="44" y="302" width="460" height="50" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/><rect x="56" y="312" width="30" height="30" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/><path d="M12 2l8 4.5v11L12 22l-8-4.5v-11L12 2z" transform="translate(59,315)" stroke="#38bdf8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="324" class="a-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Interactive 3D Web</text><text x="98" y="341" class="a-mono" font-size="10.5" fill="#94a3b8">Three.js, React Three Fiber &amp; GSAP motioncraft</text>
+      <rect x="44" y="186" width="460" height="50" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/><rect x="56" y="196" width="30" height="30" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.38"/><path d="M12 3L4 9v6l8 6 8-6V9l-8-6z" transform="translate(59,199)" stroke="#38bdf8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="208" class="a-sans" font-size="13.5" font-weight="700" fill="#f8fafc">AI &amp; Data Science</text><text x="98" y="225" class="a-mono" font-size="10.5" fill="#94a3b8">Python, ML pipelines &amp; intelligent triage systems</text><rect x="44" y="244" width="460" height="50" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/><rect x="56" y="254" width="30" height="30" rx="8" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.38"/><path d="M4 6h16v12H4z M8 10l2 2-2 2 M12 14h4" transform="translate(59,257)" stroke="#818cf8" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="266" class="a-sans" font-size="13.5" font-weight="700" fill="#f8fafc">Full-Stack Products</text><text x="98" y="283" class="a-mono" font-size="10.5" fill="#94a3b8">Next.js, TypeScript, Prisma &amp; scalable backends</text><rect x="44" y="302" width="460" height="50" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/><rect x="56" y="312" width="30" height="30" rx="8" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.38"/><path d="M12 2l8 4.5v11L12 22l-8-4.5v-11L12 2z" transform="translate(59,315)" stroke="#2dd4bf" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="324" class="a-sans" font-size="13.5" font-weight="700" fill="#f8fafc">Interactive 3D Web</text><text x="98" y="341" class="a-mono" font-size="10.5" fill="#94a3b8">Three.js, React Three Fiber &amp; GSAP motioncraft</text>
 
-      <!-- Right Card: HOBBIES CAROUSEL -->
-      <rect x="550" y="20" width="530" height="345" rx="16" fill="#10121e" stroke="#ffffff" stroke-opacity="0.09"/>
-      <text x="576" y="50" class="a-mono" font-size="11" font-weight="700" fill="#a78bfa" letter-spacing="1.4">// 02 · OFF THE CLOCK</text>
+      <rect x="550" y="20" width="530" height="345" rx="16" fill="#0c101b" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="576" y="50" class="a-mono" font-size="11" font-weight="700" fill="#818cf8" letter-spacing="1.4">// 02 · OFF THE CLOCK</text>
       <text x="576" y="74" class="a-sans" font-size="20" font-weight="700" fill="#f8fafc">Hobbies &amp; Daily Fuel</text>
 
-      <!-- Story Progress Bars (3 segments x 146px) -->
-      <rect x="576" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.14"/>
-      <rect x="576" y="90" width="146" height="3.5" rx="1.75" fill="#22d3ee" class="a-b1"/>
-      <rect x="734" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.14"/>
-      <rect x="734" y="90" width="146" height="3.5" rx="1.75" fill="#a78bfa" class="a-b2"/>
-      <rect x="892" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.14"/>
-      <rect x="892" y="90" width="146" height="3.5" rx="1.75" fill="#38bdf8" class="a-b3"/>
+      <rect x="576" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.12"/>
+      <rect x="576" y="90" width="146" height="3.5" rx="1.75" fill="#38bdf8" class="a-b1"/>
+      <rect x="734" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.12"/>
+      <rect x="734" y="90" width="146" height="3.5" rx="1.75" fill="#818cf8" class="a-b2"/>
+      <rect x="892" y="90" width="146" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.12"/>
+      <rect x="892" y="90" width="146" height="3.5" rx="1.75" fill="#2dd4bf" class="a-b3"/>
 
-      <!-- Carousel Viewport -->
-      <rect x="576" y="106" width="478" height="148" rx="14" fill="#0b0d15" stroke="#a78bfa" stroke-opacity="0.24"/>
+      <rect x="576" y="106" width="478" height="148" rx="14" fill="#090b12" stroke="#818cf8" stroke-opacity="0.22"/>
 
-      <!-- Slide 1: 3D Cars & Motion -->
       <g class="a-s1">
-        <rect x="596" y="124" width="128" height="112" rx="12" fill="#131624" stroke="#22d3ee" stroke-opacity="0.35"/>
-        <!-- Stylized Car Silhouette (nod to his BMW/Porsche 3D repos) -->
-        <path d="M614 186 L628 164 L668 158 L692 172 L708 176 L708 192 L614 192 Z" fill="#1e293b" stroke="#22d3ee" stroke-width="1.8"/>
-        <circle cx="634" cy="193" r="8" fill="#0d0e16" stroke="#22d3ee" stroke-width="2"/>
-        <circle cx="690" cy="193" r="8" fill="#0d0e16" stroke="#22d3ee" stroke-width="2"/>
-        <circle cx="705" cy="180" r="3" fill="#fb7185"/>
-        <text x="660" y="146" text-anchor="middle" class="a-mono" font-size="9.5" fill="#22d3ee">THREE.JS LAB</text>
-        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#22d3ee">SLIDE 01 / 03</text>
+        <rect x="596" y="124" width="128" height="112" rx="12" fill="#0f1320" stroke="#38bdf8" stroke-opacity="0.32"/>
+        <path d="M614 186 L628 164 L668 158 L692 172 L708 176 L708 192 L614 192 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+        <circle cx="634" cy="193" r="8" fill="#090b12" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="690" cy="193" r="8" fill="#090b12" stroke="#38bdf8" stroke-width="2"/>
+        <circle cx="705" cy="180" r="3" fill="#f43f5e"/>
+        <text x="660" y="146" text-anchor="middle" class="a-mono" font-size="9.5" fill="#38bdf8">THREE.JS LAB</text>
+        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#38bdf8">SLIDE 01 / 03</text>
         <text x="742" y="170" class="a-sans" font-size="18" font-weight="700" fill="#f8fafc">3D Cars &amp; WebGL</text>
         <text x="742" y="194" class="a-sans" font-size="12.5" fill="#94a3b8">Building interactive Porsche &amp; BMW</text>
         <text x="742" y="212" class="a-sans" font-size="12.5" fill="#94a3b8">showrooms in React Three Fiber.</text>
       </g>
 
-      <!-- Slide 2: Hackathons & AI -->
       <g class="a-s2">
-        <rect x="596" y="124" width="128" height="112" rx="12" fill="#131624" stroke="#a78bfa" stroke-opacity="0.35"/>
-        <path d="M644 152 h32 v22 c0 12-32 12-32 0z M660 174 v14 M648 192 h24" stroke="#a78bfa" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <circle cx="660" cy="162" r="5" fill="#22d3ee"/>
-        <text x="660" y="144" text-anchor="middle" class="a-mono" font-size="9.5" fill="#a78bfa">TEAM BRAINBYTES</text>
-        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#a78bfa">SLIDE 02 / 03</text>
+        <rect x="596" y="124" width="128" height="112" rx="12" fill="#0f1320" stroke="#818cf8" stroke-opacity="0.32"/>
+        <path d="M644 152 h32 v22 c0 12-32 12-32 0z M660 174 v14 M648 192 h24" stroke="#818cf8" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="660" cy="162" r="5" fill="#38bdf8"/>
+        <text x="660" y="144" text-anchor="middle" class="a-mono" font-size="9.5" fill="#818cf8">TEAM BRAINBYTES</text>
+        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#818cf8">SLIDE 02 / 03</text>
         <text x="742" y="170" class="a-sans" font-size="18" font-weight="700" fill="#f8fafc">Hackathons &amp; AI</text>
         <text x="742" y="194" class="a-sans" font-size="12.5" fill="#94a3b8">Turning 24-hour ideas into working</text>
         <text x="742" y="212" class="a-sans" font-size="12.5" fill="#94a3b8">SIH &amp; civic-tech prototypes.</text>
       </g>
 
-      <!-- Slide 3: Late-Night Builds -->
       <g class="a-s3">
-        <rect x="596" y="124" width="128" height="112" rx="12" fill="#131624" stroke="#38bdf8" stroke-opacity="0.35"/>
-        <rect x="638" y="166" width="38" height="28" rx="6" fill="#0d0e16" stroke="#38bdf8" stroke-width="2"/>
-        <path d="M676 172 h7 a5 5 0 0 1 0 12 h-7" stroke="#38bdf8" stroke-width="2" fill="none"/>
-        <path d="M648 156 q3 -6 0 -10 M660 156 q3 -6 0 -10" stroke="#22d3ee" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <text x="660" y="142" text-anchor="middle" class="a-mono" font-size="9.5" fill="#38bdf8">02:00 AM FLOW</text>
-        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#38bdf8">SLIDE 03 / 03</text>
+        <rect x="596" y="124" width="128" height="112" rx="12" fill="#0f1320" stroke="#2dd4bf" stroke-opacity="0.32"/>
+        <rect x="638" y="166" width="38" height="28" rx="6" fill="#090b12" stroke="#2dd4bf" stroke-width="2"/>
+        <path d="M676 172 h7 a5 5 0 0 1 0 12 h-7" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+        <path d="M648 156 q3 -6 0 -10 M660 156 q3 -6 0 -10" stroke="#38bdf8" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <text x="660" y="142" text-anchor="middle" class="a-mono" font-size="9.5" fill="#2dd4bf">02:00 AM FLOW</text>
+        <text x="742" y="144" class="a-mono" font-size="10.5" fill="#2dd4bf">SLIDE 03 / 03</text>
         <text x="742" y="170" class="a-sans" font-size="18" font-weight="700" fill="#f8fafc">Midnight Coffee &amp; Code</text>
         <text x="742" y="194" class="a-sans" font-size="12.5" fill="#94a3b8">Data experiments, music &amp; pushing</text>
         <text x="742" y="212" class="a-sans" font-size="12.5" fill="#94a3b8">clean commits before sunrise.</text>
       </g>
 
-      <!-- 3 Daily Rings -->
       <g transform="translate(576, 268)">
-        <rect x="0" y="0" width="150" height="78" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/>
+        <rect x="0" y="0" width="150" height="78" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/>
         <circle cx="38" cy="39" r="18" stroke="#1e293b" stroke-width="4"/>
-        <circle cx="38" cy="39" r="18" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r1"/>
-        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#22d3ee">84%</text>
-        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f1f5f9">CODE</text>
+        <circle cx="38" cy="39" r="18" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r1"/>
+        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#38bdf8">84%</text>
+        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f8fafc">CODE</text>
         <text x="68" y="51" class="a-mono" font-size="10" fill="#94a3b8">daily commits</text>
       </g>
       <g transform="translate(740, 268)">
-        <rect x="0" y="0" width="150" height="78" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/>
+        <rect x="0" y="0" width="150" height="78" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/>
         <circle cx="38" cy="39" r="18" stroke="#1e293b" stroke-width="4"/>
-        <circle cx="38" cy="39" r="18" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r2"/>
-        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#a78bfa">80%</text>
-        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f1f5f9">DATA</text>
+        <circle cx="38" cy="39" r="18" stroke="#818cf8" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r2"/>
+        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#818cf8">80%</text>
+        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f8fafc">DATA</text>
         <text x="68" y="51" class="a-mono" font-size="10" fill="#94a3b8">ML &amp; Python</text>
       </g>
       <g transform="translate(904, 268)">
-        <rect x="0" y="0" width="150" height="78" rx="12" fill="#131624" stroke="#ffffff" stroke-opacity="0.07"/>
+        <rect x="0" y="0" width="150" height="78" rx="12" fill="#0f1320" stroke="#ffffff" stroke-opacity="0.08"/>
         <circle cx="38" cy="39" r="18" stroke="#1e293b" stroke-width="4"/>
-        <circle cx="38" cy="39" r="18" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r3"/>
-        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#38bdf8">88%</text>
-        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f1f5f9">BUILD</text>
+        <circle cx="38" cy="39" r="18" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" transform="rotate(-90 38 39)" class="a-r3"/>
+        <text x="38" y="43" text-anchor="middle" class="a-mono" font-size="10" font-weight="700" fill="#2dd4bf">88%</text>
+        <text x="68" y="34" class="a-sans" font-size="12.5" font-weight="700" fill="#f8fafc">BUILD</text>
         <text x="68" y="51" class="a-mono" font-size="10" fill="#94a3b8">3D &amp; apps</text>
       </g>
     
